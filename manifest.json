@@ -1,0 +1,36 @@
+{
+  "manifest_version": 3,
+  "name": "Prism Reader",
+  "version": "0.1",
+  "description": "Uses AI to semantically highlight research papers.",
+"permissions": [
+    "sidePanel",
+    "storage",
+    "activeTab",
+    "scripting"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "side_panel": {
+    "default_path": "sidepanel.html"
+  },
+  "icons": {
+    "128": "icon.png"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "commands": {
+    "open_prism_reader_panel": {
+      "description": "Open Prism Reader side panel"
+    }
+  },
+  "content_scripts": [
+    {
+        "matches": ["<all_urls>"],
+        "js": ["content-script.js"],
+        "css": ["styles.css"]
+    }
+    ]
+}

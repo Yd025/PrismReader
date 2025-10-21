@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Prism Reader</title>
+  <style>
+    body { padding: 10px; font-family: sans-serif; }
+    button { width: 100%; padding: 10px; }
+  </style>
+</head>
+<body>
+  <h3>Prism Reader</h3>
+  <button id="analyze-button">Analyze & Highlight</button>
+  <button id="clear-button" style="margin-top:8px">Clear All Highlights</button>
+  <div id="status" style="margin:8px 0; font-size:12px; color:#555;"></div>
+  <hr style="margin:12px 0;" />
+  <section>
+    <h4 style="margin:6px 0">Colors</h4>
+    <div style="display:flex; gap:6px; align-items:center; margin-bottom:6px;">
+      <label for="preset-select">Preset</label>
+      <select id="preset-select" style="flex:1">
+        <option value="standard">Standard</option>
+        <option value="highContrast">High Contrast</option>
+        <option value="dyslexiaFriendly">Dyslexia Friendly</option>
+      </select>
+      <button id="apply-preset">Apply</button>
+    </div>
+    <div style="display:grid;grid-template-columns:1fr auto;gap:6px;align-items:center;">
+      <label for="color-concept">Concept</label>
+      <input id="color-concept" type="color" />
+      <label for="color-definition">Definition</label>
+      <input id="color-definition" type="color" />
+      <label for="color-feature">Feature</label>
+      <input id="color-feature" type="color" />
+      <label for="color-cause">Cause</label>
+      <input id="color-cause" type="color" />
+      <label for="color-effect">Effect</label>
+      <input id="color-effect" type="color" />
+      <label for="color-example">Example</label>
+      <input id="color-example" type="color" />
+    </div>
+    <button id="save-colors" style="margin-top:8px">Save Colors</button>
+  </section>
+
+  <script src="sidepanel.js"></script>
+</body>
+</html>

@@ -1,0 +1,30 @@
+.ai-highlight-concept {
+  background-color: #ADD8E6; /* Light Blue */
+  border-bottom: 2px solid #69c;
+  transition: background-color 0.3s ease;
+}
+.ai-highlight-definition {
+  background-color: #FFFFE0; /* Light Yellow */
+  border-bottom: 2px solid #cc6;
+  transition: background-color 0.3s ease;
+}
+.ai-highlight-feature {
+  background-color: #FFC0CB; /* Pink */
+  border-bottom: 2px solid #c69;
+  transition: background-color 0.3s ease;
+}
+.ai-highlight-cause {
+  background-color: #90EE90; /* Light Green */
+  border-bottom: 2px solid #6c6;
+  transition: background-color 0.3s ease;
+}
+.ai-highlight-effect {
+  background-color: #AFEEEE; /* Light Teal */
+  border-bottom: 2px solid #6cc;
+  transition: background-color 0.3s ease;
+}
+.ai-highlight-example {
+  background-color: #E8E8E8; /* Light Grey */
+  border-bottom: 2px solid #999;
+  transition: background-color 0.3s ease;
+}
